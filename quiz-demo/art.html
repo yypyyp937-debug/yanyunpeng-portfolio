@@ -1,0 +1,2638 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>知识面包 · 艺术概论 刷题</title>
+    <script>
+const QUESTIONS = [{"id":1,"chapter":"1","category":"基本概念","question":"《艺术概论》作为课程，其学科本质上是（）","options":["艺术史","艺术批评","艺术理论","艺术创作方法"],"answer":2},{"id":8,"chapter":"1","category":"人物思想","question":"提出“艺术是幻象或直觉”、“直觉只能来自情感”的是（）","options":["黑格尔","克罗齐","柏格森","弗洛伊德"],"answer":1},{"id":15,"chapter":"1","category":"形式主义","question":"毕达哥拉斯学派用（）的原则考察音乐、建筑、雕刻等艺术。","options":["数与节奏的和谐","色彩与线条","情感与表现","理念与形象"],"answer":0},{"id":22,"chapter":"1","category":"经典论述","question":"恩格斯在《在马克思墓前的讲话》中指出，人们首先必须（），然后才能从事政治、科学、艺术、宗教等。","options":["有思想","有自由","吃、喝、住、穿","有社会关系"],"answer":2},{"id":31,"chapter":"2","category":"核心概念","question":"艺术的首要本质和第一层面的本质是（）","options":["审美本质","认识本质","社会性","实践性"],"answer":2},{"id":73,"chapter":"2","category":"概念辨析","question":"政治对艺术的影响是（）","options":["决定与被决定的关系","相互影响的关系","艺术从属于政治的关系","毫无关系"],"answer":1},{"id":115,"chapter":"2","category":"概念辨析","question":"艺术形象的三大特性是（）","options":["真实性、典型性、情感性","具体性、概括性、感染性","抽象性、逻辑性、系统性","实用性、美观性、经济性"],"answer":1},{"id":157,"chapter":"2","category":"核心概念","question":"艺术既能根据美的现实而创造艺术美，也能根据丑的现实而反映现实丑，并且通过审美创造使（）","options":["现实丑变得更丑","现实丑转化为艺术美","现实丑消失","现实丑成为审美对象"],"answer":1},{"id":201,"chapter":"3","category":"核心概念","question":"整个艺术系统是由众多不同的（）组成的。","options":["艺术流派","艺术门类","艺术风格","艺术思潮"],"answer":1},{"id":233,"chapter":"3","category":"细节","question":"书法根据字体的不同，分为篆、隶、楷、行、（）五个基本类型。","options":["草","简","帛","刻"],"answer":0},{"id":265,"chapter":"3","category":"人物思想","question":"现代英国小说家和剧作家约翰·高尔斯华绥所说：“真正的戏剧行动是（）的行动。”","options":["情节","性格","冲突","语言"],"answer":1},{"id":297,"chapter":"3","category":"核心概念","question":"散文最显著的特点是（）","options":["形式多样、手法灵活","注重抒情","高度凝练","格律严格"],"answer":0},{"id":331,"chapter":"4","category":"核心概念","question":"艺术发生学是研究艺术发生的（）及其过程的理论。","options":["原因","方式","规律","特点"],"answer":0},{"id":356,"chapter":"4","category":"细节","question":"我国发现的最古老的建筑在黑龙江（）地方的洞窟。","options":["依兰县倭肯哈达","哈尔滨","齐齐哈尔","牡丹江"],"answer":0},{"id":381,"chapter":"4","category":"经典论述","question":"恩格斯说：“不论在法国或是在德国，哲学和那个时代的文学的普遍繁荣一样，都是（）的结果。”","options":["政治改革","经济高涨","文化复兴","社会变革"],"answer":1},{"id":406,"chapter":"4","category":"细节","question":"艺术遗产中有精华，也有糟粕。区分精华与糟粕的可靠尺度是看它能否促进（）的发展和满足人民精神生活的需要。","options":["生产力","艺术生产力","社会","经济"],"answer":1},{"id":431,"chapter":"5","category":"核心概念","question":"艺术家是艺术创作的（）","options":["主体","客体","媒介","工具"],"answer":0},{"id":443,"chapter":"5","category":"细节","question":"艺术家需要具备（）的技艺。","options":["精湛","一般","粗糙","普通"],"answer":0},{"id":455,"chapter":"5","category":"细节","question":"在艺术构思过程中，艺术家需要进行（）活动。","options":["形象思维","抽象思维","逻辑思维","数学思维"],"answer":0},{"id":467,"chapter":"5","category":"细节","question":"现实主义创作方法的基本特征是（）","options":["按照生活的本来面目再现生活","按照理想的样子表现生活","按照主观情感表现生活","按照形式规律表现生活"],"answer":0},{"id":481,"chapter":"6","category":"核心概念","question":"艺术作品的内容与形式是（）的关系。","options":["辩证统一","绝对对立","互不相干","完全相同"],"answer":0},{"id":486,"chapter":"6","category":"细节","question":"结构是艺术作品的（）","options":["内部组织构造","外部表现形式","思想内容","情感表达"],"answer":0},{"id":491,"chapter":"6","category":"核心概念","question":"意境是中国古典美学中一个独特的（）","options":["范畴","概念","定义","规律"],"answer":0},{"id":496,"chapter":"6","category":"细节","question":"艺术作品的格调有高低之分，取决于艺术家的（）","options":["思想境界","经济状况","社会地位","家庭背景"],"answer":0}];
+        if (typeof module !== "undefined" && module.exports) module.exports = QUESTIONS;
+
+</script>
+    <style>
+        :root {
+            --brand: #E08FA9;
+            --brand-light: #FDEEF2;
+            --brand-soft: #F6D7E0;
+            --brand-dark: #A85A73;
+            --text: #3D3D3D;
+            --text-secondary: #6B6B6B;
+            --bg: #FEF7FA;
+            --card: #FFFFFF;
+            --success: #52C41A;
+            --success-light: #F6FFED;
+            --error: #FF4D4F;
+            --error-light: #FFF2F0;
+            --info: #E0708F;
+            --info-light: #FDECF1;
+            --radius: 24px;
+            --radius-sm: 16px;
+            --shadow: 0 8px 24px rgba(224, 143, 169, 0.12);
+            --shadow-lg: 0 16px 48px rgba(224, 143, 169, 0.18);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            height: 100%;
+            font-family: 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .app {
+            min-height: 100%;
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 0 20px 40px;
+            position: relative;
+        }
+
+        /* Header */
+        .header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 24px 0 16px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 900;
+            font-size: 22px;
+            color: var(--brand-dark);
+            text-decoration: none;
+        }
+
+        .brand-icon {
+            width: 36px;
+            height: 36px;
+            background: linear-gradient(135deg, var(--brand), #EFAFC0);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            box-shadow: 0 4px 12px rgba(224, 143, 169, 0.25);
+        }
+
+        .header-actions {
+            display: flex;
+            gap: 8px;
+        }
+
+        .header-actions .icon-btn {
+            position: relative;
+        }
+
+        .badge {
+            position: absolute;
+            top: -2px;
+            right: -2px;
+            min-width: 18px;
+            height: 18px;
+            border-radius: 9px;
+            background: var(--error);
+            color: #fff;
+            font-size: 10px;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0 5px;
+            line-height: 1;
+        }
+
+        .badge.hidden {
+            display: none;
+        }
+
+        .icon-btn {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            border: none;
+            background: var(--card);
+            color: var(--brand-dark);
+            font-size: 18px;
+            cursor: pointer;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s;
+        }
+
+        .icon-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        /* Home Screen */
+        .home-hero {
+            background: linear-gradient(145deg, #EFAFC0 0%, var(--brand) 100%);
+            border-radius: var(--radius);
+            padding: 44px 28px;
+            text-align: center;
+            color: #fff;
+            position: relative;
+            overflow: hidden;
+            margin-bottom: 24px;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .home-hero::before,
+        .home-hero::after {
+            content: '';
+            position: absolute;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.18);
+        }
+
+        .home-hero::before {
+            width: 180px;
+            height: 180px;
+            top: -60px;
+            right: -40px;
+        }
+
+        .home-hero::after {
+            width: 120px;
+            height: 120px;
+            bottom: -40px;
+            left: -30px;
+        }
+
+        .home-hero h1 {
+            font-size: 36px;
+            font-weight: 900;
+            margin-bottom: 12px;
+            letter-spacing: 2px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .home-hero .subtitle {
+            font-size: 14px;
+            opacity: 0.95;
+            letter-spacing: 6px;
+            margin-bottom: 32px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .chapter-card {
+            background: rgba(255,255,255,0.95);
+            border-radius: var(--radius-sm);
+            padding: 24px;
+            color: var(--text);
+            text-align: left;
+            position: relative;
+            z-index: 1;
+        }
+
+        .chapter-card .label {
+            font-size: 12px;
+            color: var(--brand-dark);
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+
+        .chapter-card .title {
+            font-size: 22px;
+            font-weight: 800;
+            margin-bottom: 8px;
+            color: #2C2C2C;
+        }
+
+        .chapter-card .meta {
+            font-size: 13px;
+            color: var(--text-secondary);
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .meta-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+
+        .feature-card {
+            background: var(--card);
+            border-radius: var(--radius-sm);
+            padding: 20px;
+            box-shadow: var(--shadow);
+        }
+
+        .feature-card .icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            margin-bottom: 12px;
+        }
+
+        .feature-card:nth-child(1) .icon { background: var(--success-light); }
+        .feature-card:nth-child(2) .icon { background: var(--info-light); }
+        .feature-card:nth-child(3) .icon { background: var(--error-light); }
+        .feature-card:nth-child(4) .icon { background: var(--brand-light); }
+
+        .feature-card h3 {
+            font-size: 15px;
+            font-weight: 800;
+            margin-bottom: 6px;
+        }
+
+        .feature-card p {
+            font-size: 12px;
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+
+        /* Chapter Selector */
+        .chapter-selector {
+            background: var(--card);
+            border-radius: var(--radius-sm);
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: var(--shadow);
+        }
+
+        .chapter-selector-title {
+            font-size: 14px;
+            font-weight: 800;
+            color: var(--text-secondary);
+            margin-bottom: 12px;
+        }
+
+        .chapter-options {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .chapter-opt {
+            padding: 10px 20px;
+            border-radius: 12px;
+            border: 2px solid var(--brand-soft);
+            background: var(--card);
+            color: var(--text);
+            font-size: 14px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .chapter-opt:hover {
+            border-color: var(--brand);
+        }
+
+        .chapter-opt.active {
+            background: linear-gradient(135deg, var(--brand), #EFAFC0);
+            border-color: var(--brand);
+            color: #fff;
+            box-shadow: 0 4px 12px rgba(224, 143, 169, 0.25);
+        }
+
+        /* PP学长 Watermark */
+        .pp-watermark {
+            position: fixed;
+            bottom: 12px;
+            right: 16px;
+            font-size: 11px;
+            font-weight: 700;
+            color: rgba(224, 143, 169, 0.28);
+            pointer-events: none;
+            z-index: 9999;
+            letter-spacing: 1px;
+            user-select: none;
+        }
+
+        .pp-watermark::before {
+            content: '🎓 ';
+        }
+
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 18px 28px;
+            border: none;
+            border-radius: var(--radius-sm);
+            font-size: 17px;
+            font-weight: 800;
+            cursor: pointer;
+            transition: all 0.2s;
+            text-align: center;
+            text-decoration: none;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--brand), #EFAFC0);
+            color: #fff;
+            box-shadow: 0 8px 20px rgba(224, 143, 169, 0.35);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 28px rgba(224, 143, 169, 0.45);
+        }
+
+        .btn-primary:active {
+            transform: translateY(0);
+        }
+
+        .btn-secondary {
+            background: #fff;
+            color: var(--brand-dark);
+            border: 2px solid var(--brand-soft);
+            margin-top: 12px;
+        }
+
+        .btn-secondary:hover {
+            background: var(--brand-light);
+        }
+
+        /* Quiz Screen */
+        .screen {
+            display: none;
+        }
+
+        .screen.active {
+            display: block;
+        }
+
+        .quiz-header {
+            background: var(--card);
+            border-radius: var(--radius-sm);
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: var(--shadow);
+        }
+
+        .progress-info {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+            font-size: 13px;
+            color: var(--text-secondary);
+        }
+
+        .progress-info .current {
+            font-weight: 800;
+            color: var(--brand-dark);
+            font-size: 15px;
+        }
+
+        .progress-bar {
+            height: 10px;
+            background: var(--brand-light);
+            border-radius: 5px;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, var(--brand), #EFAFC0);
+            border-radius: 5px;
+            transition: width 0.4s ease;
+        }
+
+        .question-card {
+            position: relative;
+            background: var(--card);
+            border-radius: var(--radius);
+            padding: 28px;
+            margin-bottom: 20px;
+            box-shadow: var(--shadow);
+        }
+
+        .category-tag {
+            display: inline-block;
+            background: var(--brand-light);
+            color: var(--brand-dark);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 6px 12px;
+            border-radius: 20px;
+            margin-bottom: 16px;
+        }
+
+        .question-text {
+            font-size: 18px;
+            font-weight: 700;
+            line-height: 1.7;
+            color: #2C2C2C;
+            margin-bottom: 24px;
+        }
+
+        .options-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .option {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            padding: 18px;
+            border: 2px solid #F0F0F0;
+            border-radius: var(--radius-sm);
+            cursor: pointer;
+            transition: all 0.2s;
+            background: #fff;
+        }
+
+        .option:hover:not(.disabled) {
+            border-color: var(--brand-soft);
+            background: var(--brand-light);
+        }
+
+        .option.selected {
+            border-color: var(--brand);
+            background: var(--brand-light);
+        }
+
+        .option.correct {
+            border-color: var(--success);
+            background: var(--success-light);
+        }
+
+        .option.wrong {
+            border-color: var(--error);
+            background: var(--error-light);
+        }
+
+        .option.disabled {
+            cursor: default;
+        }
+
+        .option-letter {
+            flex-shrink: 0;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background: #F5F5F5;
+            color: var(--text-secondary);
+            font-weight: 800;
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s;
+        }
+
+        .option.selected .option-letter {
+            background: var(--brand);
+            color: #fff;
+        }
+
+        .option.correct .option-letter {
+            background: var(--success);
+            color: #fff;
+        }
+
+        .option.wrong .option-letter {
+            background: var(--error);
+            color: #fff;
+        }
+
+        .option-text {
+            font-size: 15px;
+            line-height: 1.6;
+            padding-top: 4px;
+        }
+
+        .option-note {
+            display: none;
+            margin-top: 12px;
+            padding: 12px 14px;
+            background: rgba(224, 143, 169, 0.08);
+            border-radius: 10px;
+            font-size: 13px;
+            line-height: 1.7;
+            color: var(--text-secondary);
+            border-left: 3px solid var(--brand);
+            width: 100%;
+        }
+
+        .option-note.show {
+            display: block;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .option-note .note-label {
+            font-weight: 800;
+            color: var(--brand-dark);
+            font-size: 12px;
+            margin-bottom: 4px;
+        }
+
+        .option.flippable {
+            cursor: pointer;
+            flex-wrap: wrap;
+        }
+
+        .option.flippable:hover {
+            border-color: var(--brand-soft);
+        }
+
+        .option-hint {
+            display: none;
+            text-align: center;
+            margin-top: 16px;
+            font-size: 13px;
+            color: var(--brand-dark);
+            background: var(--brand-light);
+            padding: 10px 16px;
+            border-radius: 12px;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .option-hint.show {
+            display: block;
+        }
+
+        .explanation {
+            background: #FAFAFA;
+            border-radius: var(--radius-sm);
+            padding: 20px;
+            margin-top: 20px;
+            border-left: 4px solid var(--brand);
+            display: none;
+        }
+
+        .explanation.show {
+            display: block;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .explanation-title {
+            font-weight: 800;
+            color: var(--brand-dark);
+            margin-bottom: 10px;
+            font-size: 15px;
+        }
+
+        .explanation-text {
+            font-size: 14px;
+            line-height: 1.8;
+            color: var(--text-secondary);
+        }
+
+        .quiz-actions {
+            display: flex;
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        .quiz-actions .btn {
+            flex: 1;
+            margin-top: 0;
+        }
+
+        /* Result Screen */
+        .result-hero {
+            background: linear-gradient(145deg, #EFAFC0 0%, var(--brand) 100%);
+            border-radius: var(--radius);
+            padding: 36px 28px;
+            text-align: center;
+            color: #fff;
+            margin-bottom: 24px;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .result-hero .score-circle {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.95);
+            margin: 0 auto 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+        }
+
+        .score-circle .score {
+            font-size: 42px;
+            font-weight: 900;
+            color: var(--brand-dark);
+            line-height: 1;
+        }
+
+        .score-circle .total {
+            font-size: 14px;
+            color: var(--text-secondary);
+            margin-top: 4px;
+        }
+
+        .result-hero h2 {
+            font-size: 24px;
+            font-weight: 900;
+            margin-bottom: 8px;
+        }
+
+        .result-hero .result-desc {
+            font-size: 14px;
+            opacity: 0.95;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+
+        .stat-card {
+            background: var(--card);
+            border-radius: var(--radius-sm);
+            padding: 18px 12px;
+            text-align: center;
+            box-shadow: var(--shadow);
+        }
+
+        .stat-card .value {
+            font-size: 26px;
+            font-weight: 900;
+            color: var(--brand-dark);
+        }
+
+        .stat-card .label {
+            font-size: 12px;
+            color: var(--text-secondary);
+            margin-top: 4px;
+        }
+
+        .section-card {
+            background: var(--card);
+            border-radius: var(--radius);
+            padding: 24px;
+            margin-bottom: 20px;
+            box-shadow: var(--shadow);
+        }
+
+        .section-card h3 {
+            font-size: 18px;
+            font-weight: 800;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .weakness-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 14px 0;
+            border-bottom: 1px solid #F5F5F5;
+        }
+
+        .weakness-item:last-child {
+            border-bottom: none;
+        }
+
+        .weakness-info {
+            flex: 1;
+        }
+
+        .weakness-name {
+            font-weight: 700;
+            font-size: 14px;
+            margin-bottom: 4px;
+        }
+
+        .weakness-detail {
+            font-size: 12px;
+            color: var(--text-secondary);
+        }
+
+        .weakness-rate {
+            font-size: 20px;
+            font-weight: 900;
+            color: var(--error);
+        }
+
+        .mistake-item {
+            padding: 16px;
+            background: #FAFAFA;
+            border-radius: var(--radius-sm);
+            margin-bottom: 12px;
+        }
+
+        .mistake-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .mistake-q {
+            font-weight: 700;
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 10px;
+            color: #2C2C2C;
+        }
+
+        .mistake-answer {
+            font-size: 13px;
+            color: var(--text-secondary);
+            margin-bottom: 8px;
+        }
+
+        .mistake-answer .wrong-text {
+            color: var(--error);
+            text-decoration: line-through;
+            margin-right: 8px;
+        }
+
+        .mistake-answer .right-text {
+            color: var(--success);
+            font-weight: 700;
+        }
+
+        .mistake-tip {
+            font-size: 13px;
+            color: var(--brand-dark);
+            background: var(--brand-light);
+            padding: 10px 12px;
+            border-radius: 10px;
+            line-height: 1.6;
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 40px 20px;
+            color: var(--text-secondary);
+        }
+
+        .empty-state .emoji {
+            font-size: 48px;
+            margin-bottom: 12px;
+        }
+
+        .empty-state p {
+            font-size: 14px;
+        }
+
+        .action-bar {
+            position: sticky;
+            bottom: 0;
+            background: var(--bg);
+            padding: 16px 0;
+            margin: 0 -20px;
+            padding-left: 20px;
+            padding-right: 20px;
+        }
+
+        /* Wrong Book Screen */
+        .wb-hero {
+            background: linear-gradient(145deg, #EFAFC0 0%, var(--brand) 100%);
+            border-radius: var(--radius);
+            padding: 32px 28px;
+            text-align: center;
+            color: #fff;
+            margin-bottom: 20px;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .wb-hero .wb-count {
+            font-size: 48px;
+            font-weight: 900;
+            line-height: 1;
+            margin-bottom: 8px;
+        }
+
+        .wb-hero .wb-label {
+            font-size: 14px;
+            opacity: 0.95;
+            letter-spacing: 2px;
+        }
+
+        .wb-stats {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+
+        .wb-tag {
+            background: var(--card);
+            border-radius: 20px;
+            padding: 8px 14px;
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--text-secondary);
+            box-shadow: var(--shadow);
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .wb-tag .tag-count {
+            background: var(--brand-light);
+            color: var(--brand-dark);
+            border-radius: 10px;
+            padding: 2px 8px;
+            font-size: 11px;
+        }
+
+        .wb-toolbar {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .wb-toolbar .btn {
+            flex: 1;
+            margin-top: 0;
+            padding: 14px 16px;
+            font-size: 14px;
+        }
+
+        .wb-item {
+            background: var(--card);
+            border-radius: var(--radius-sm);
+            padding: 20px;
+            margin-bottom: 14px;
+            box-shadow: var(--shadow);
+            position: relative;
+        }
+
+        .wb-item-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 12px;
+        }
+
+        .wb-item-cat {
+            display: inline-block;
+            background: var(--brand-light);
+            color: var(--brand-dark);
+            font-size: 11px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 16px;
+        }
+
+        .wb-item-num {
+            font-size: 12px;
+            color: var(--text-secondary);
+            font-weight: 700;
+        }
+
+        .wb-item-q {
+            font-size: 15px;
+            font-weight: 700;
+            line-height: 1.7;
+            color: #2C2C2C;
+            margin-bottom: 14px;
+        }
+
+        .wb-item-opts {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-bottom: 14px;
+        }
+
+        .wb-opt {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            padding: 10px 12px;
+            border-radius: 10px;
+            font-size: 13px;
+            line-height: 1.5;
+            border: 1.5px solid transparent;
+        }
+
+        .wb-opt.right {
+            background: var(--success-light);
+            border-color: var(--success);
+            color: #2C2C2C;
+            font-weight: 700;
+        }
+
+        .wb-opt .opt-letter {
+            flex-shrink: 0;
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 11px;
+            font-weight: 800;
+            background: var(--success);
+            color: #fff;
+        }
+
+        .wb-item-exp {
+            background: #FAFAFA;
+            border-radius: 12px;
+            padding: 14px;
+            border-left: 3px solid var(--brand);
+            font-size: 13px;
+            line-height: 1.7;
+            color: var(--text-secondary);
+            margin-bottom: 14px;
+        }
+
+        .wb-item-footer {
+            display: flex;
+            gap: 10px;
+            justify-content: flex-end;
+        }
+
+        .wb-mini-btn {
+            padding: 8px 16px;
+            border: none;
+            border-radius: 10px;
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .wb-mini-btn.mastered {
+            background: var(--success-light);
+            color: var(--success);
+            border: 1.5px solid var(--success);
+        }
+
+        .wb-mini-btn.mastered:hover {
+            background: var(--success);
+            color: #fff;
+        }
+
+        .wb-mini-btn.delete {
+            background: var(--error-light);
+            color: var(--error);
+            border: 1.5px solid var(--error);
+        }
+
+        .wb-mini-btn.delete:hover {
+            background: var(--error);
+            color: #fff;
+        }
+
+        .wb-confirm {
+            display: none;
+            position: fixed;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(0,0,0,0.45);
+            z-index: 200;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .wb-confirm.show {
+            display: flex;
+        }
+
+        .wb-confirm-box {
+            background: #fff;
+            border-radius: var(--radius-sm);
+            padding: 28px 24px;
+            max-width: 360px;
+            width: 100%;
+            text-align: center;
+        }
+
+        .wb-confirm-box h4 {
+            font-size: 17px;
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+
+        .wb-confirm-box p {
+            font-size: 13px;
+            color: var(--text-secondary);
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+
+        .wb-confirm-box .actions {
+            display: flex;
+            gap: 10px;
+        }
+
+        .wb-confirm-box .btn {
+            flex: 1;
+            margin-top: 0;
+            padding: 14px;
+            font-size: 14px;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Toast */
+        .toast {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) scale(0.9);
+            background: rgba(0,0,0,0.75);
+            color: #fff;
+            padding: 16px 32px;
+            border-radius: 50px;
+            font-size: 15px;
+            font-weight: 700;
+            opacity: 0;
+            pointer-events: none;
+            transition: all 0.3s;
+            z-index: 100;
+        }
+
+        .toast.show {
+            opacity: 1;
+            transform: translate(-50%, -50%) scale(1);
+        }
+
+        /* Responsive */
+        @media (min-width: 768px) {
+            .app {
+                padding: 0 24px 60px;
+            }
+
+            .home-hero {
+                padding: 60px 40px;
+            }
+
+            .home-hero h1 {
+                font-size: 48px;
+            }
+
+            .question-text {
+                font-size: 20px;
+            }
+
+            .feature-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+
+        @media (max-width: 380px) {
+            .home-hero h1 {
+                font-size: 30px;
+            }
+
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .feature-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Password Gate */
+        .pwd-gate {
+            position: fixed;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: linear-gradient(145deg, #FEF7FA 0%, #F6D7E0 100%);
+            z-index: 9998;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+        }
+
+        .pwd-gate.hide {
+            display: none;
+        }
+
+        .pwd-card {
+            background: #fff;
+            border-radius: 28px;
+            padding: 40px 32px;
+            max-width: 380px;
+            width: 100%;
+            text-align: center;
+            box-shadow: 0 16px 48px rgba(224, 143, 169, 0.2);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .pwd-card::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 6px;
+            background: linear-gradient(90deg, var(--brand), #EFAFC0);
+        }
+
+        .pwd-card .pwd-icon {
+            font-size: 48px;
+            margin-bottom: 16px;
+        }
+
+        .pwd-card h2 {
+            font-size: 22px;
+            font-weight: 900;
+            color: var(--brand-dark);
+            margin-bottom: 8px;
+        }
+
+        .pwd-card .pwd-subtitle {
+            font-size: 13px;
+            color: var(--text-secondary);
+            margin-bottom: 28px;
+            line-height: 1.6;
+        }
+
+        .pwd-card .pwd-input-wrap {
+            position: relative;
+            margin-bottom: 20px;
+        }
+
+        .pwd-card .pwd-input {
+            width: 100%;
+            padding: 16px 20px;
+            border: 2px solid var(--brand-soft);
+            border-radius: 16px;
+            font-size: 20px;
+            font-weight: 800;
+            text-align: center;
+            letter-spacing: 8px;
+            text-transform: uppercase;
+            color: var(--text);
+            outline: none;
+            transition: all 0.2s;
+            font-family: 'Noto Sans SC', monospace;
+        }
+
+        .pwd-card .pwd-input:focus {
+            border-color: var(--brand);
+            background: var(--brand-light);
+        }
+
+        .pwd-card .pwd-input.error {
+            border-color: var(--error);
+            background: var(--error-light);
+            animation: shake 0.4s ease;
+        }
+
+        .pwd-card .pwd-hint {
+            font-size: 12px;
+            color: var(--text-secondary);
+            margin-top: 16px;
+            line-height: 1.6;
+        }
+
+        .pwd-card .pwd-week-info {
+            font-size: 11px;
+            color: var(--brand-dark);
+            background: var(--brand-light);
+            border-radius: 10px;
+            padding: 8px 12px;
+            margin-top: 12px;
+            display: inline-block;
+        }
+
+    
+html.kb-embed .app { max-width: 760px; padding: 0 18px 14px; }
+html.kb-embed .header { padding: 8px 0 8px; }
+html.kb-embed .brand { font-size: 17px; gap: 7px; }
+html.kb-embed .brand-icon { font-size: 24px; }
+html.kb-embed .icon-btn { width: 32px; height: 32px; font-size: 14px; }
+html.kb-embed .quiz-header { padding: 10px 14px; margin-bottom: 10px; border-radius: 14px; }
+html.kb-embed .progress-info { margin-bottom: 7px; font-size: 13px; }
+html.kb-embed .progress-bar { height: 7px; }
+html.kb-embed .question-card { padding: 15px 17px 13px; margin-bottom: 10px; border-radius: 16px; }
+html.kb-embed .category-tag { margin-bottom: 8px; padding: 4px 9px; font-size: 11px; }
+html.kb-embed .question-text { margin-bottom: 11px; font-size: 16px; line-height: 1.5; }
+html.kb-embed .options-list { gap: 8px; }
+html.kb-embed .option { padding: 9px 12px; gap: 10px; border-radius: 12px; border-width: 1.5px; }
+html.kb-embed .option-letter,
+html.kb-embed .opt-letter { width: 26px; height: 26px; min-width: 26px; font-size: 12px; }
+html.kb-embed .option-text { font-size: 14px; line-height: 1.45; }
+html.kb-embed .quiz-actions { margin-top: 10px; }
+html.kb-embed .btn { padding: 12px 18px; font-size: 15px; border-radius: 12px; }
+html.kb-embed .fav-btn { top: 12px; right: 14px; }
+html.kb-embed .kb-demo-badge { font-size: 10px; padding: 5px 9px; }
+
+</style>
+    <style>
+        /* ===== Practice History ===== */
+        .result-time {
+            margin-top: 12px;
+            display: inline-block;
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--brand-dark);
+            background: var(--brand-light);
+            padding: 6px 16px;
+            border-radius: 20px;
+        }
+        .hist-today {
+            margin-top: 14px;
+            font-size: 13px;
+            font-weight: 500;
+            color: var(--brand-dark);
+            background: var(--brand-light);
+            border-radius: 12px;
+            padding: 10px 14px;
+            line-height: 1.7;
+        }
+        .hist-item {
+            border: 1px solid var(--brand-soft);
+            border-radius: var(--radius-sm);
+            padding: 14px 16px;
+            margin-bottom: 12px;
+            background: var(--card);
+            cursor: pointer;
+            transition: box-shadow .2s;
+        }
+        .hist-item:hover { box-shadow: var(--shadow); }
+        .hist-item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+        .hist-mode {
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--brand-dark);
+            background: var(--brand-light);
+            border-radius: 12px;
+            padding: 3px 10px;
+        }
+        .hist-date { font-size: 12px; color: var(--text-secondary); }
+        .hist-item-main {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .hist-summary { font-size: 13px; color: var(--text); line-height: 1.8; }
+        .hist-acc { font-size: 24px; font-weight: 900; }
+        .hist-acc.good { color: var(--success); }
+        .hist-acc.mid { color: var(--brand-dark); }
+        .hist-acc.bad { color: var(--error); }
+        .hist-detail { margin-top: 12px; border-top: 1px dashed var(--brand-soft); padding-top: 12px; }
+        .hist-detail h4 { font-size: 14px; margin: 10px 0 4px; }
+        .hist-avgtime { font-size: 12px; color: var(--text-secondary); margin-bottom: 6px; }
+        .ch-row { margin-bottom: 12px; }
+        .ch-row-top { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 5px; }
+        .ch-name { font-size: 13px; font-weight: 700; }
+        .ch-rate { font-size: 12px; color: var(--text-secondary); }
+        .ch-bar { height: 8px; background: var(--brand-light); border-radius: 4px; overflow: hidden; }
+        .ch-bar-fill { height: 100%; border-radius: 4px; background: linear-gradient(90deg, var(--brand), var(--brand-dark)); transition: width .4s; }
+        .btn-danger-outline {
+            background: #fff;
+            color: var(--error);
+            border: 2px solid #FFE0E0;
+            margin-top: 16px;
+            width: 100%;
+        }
+    
+        .fav-btn {
+            position: absolute; top: 24px; right: 28px;
+            font-size: 22px; cursor: pointer; background: none; border: none;
+            z-index: 5; transition: transform .15s; color: #ccc;
+        }
+        .fav-btn.active { color: #f5a623; }
+        .fav-btn:hover { transform: scale(1.2); }
+        .wrong-rank { margin: 8px 0; padding: 10px 14px; background: #f8f9fa; border-radius: 8px; }
+        .wrong-rank-bar { height: 8px; background: #e9ecef; border-radius: 4px; margin-top: 4px; overflow: hidden; }
+        .wrong-rank-fill { height: 100%; background: linear-gradient(90deg,#ff6b6b,#f5576c); border-radius: 4px; }
+
+    </style>
+<style>
+.pwd-gate{display:none!important}
+.kb-demo-badge{position:fixed;left:14px;bottom:14px;z-index:9999;display:inline-flex;align-items:center;gap:6px;padding:7px 11px;border-radius:999px;background:rgba(17,17,17,.82);color:#fff;font:600 11px/1 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;letter-spacing:.02em;box-shadow:0 4px 14px rgba(0,0,0,.18);pointer-events:none;}
+@media(max-width:640px){.kb-demo-badge{left:10px;bottom:10px;font-size:10px;padding:6px 9px}}
+</style>
+</head>
+<body>
+    <!-- Password Gate -->
+    <div class="pwd-gate" id="pwd-gate">
+        <div class="pwd-card">
+            <div class="pwd-icon">🔒</div>
+            <h2>艺概喜刷刷</h2>
+            <div class="pwd-subtitle">知识面包 · 请输入本周访问密码（8位）<br>密码每周一更新，由PP学长发放</div>
+            <div class="pwd-input-wrap">
+                <input type="text" class="pwd-input" id="pwd-input" maxlength="8" placeholder="8位密码" autocomplete="off" autocapitalize="off" spellcheck="false" onkeyup="checkPwdInput()">
+            </div>
+            <button class="btn btn-primary" onclick="verifyPassword()">进入刷题</button>
+            <div class="pwd-week-info" id="pwd-week-info"></div>
+            <div class="pwd-hint">密码由PP学长每周更新<br>如有疑问请联系PP学长获取</div>
+        </div>
+    </div>
+
+    <div class="app">
+        <header class="header">
+            <a href="#" class="brand" onclick="showHome(); return false;">
+                <div class="brand-icon">🍞</div>
+                <span>知识面包</span>
+            </a>
+            <div class="header-actions">
+                <button class="icon-btn" onclick="showWrongBook()" title="错题集">📋<span class="badge hidden" id="header-wb-badge">0</span></button>
+                <button class="icon-btn" onclick="showHistory()" title="刷题记录">📊</button>
+                <button class="icon-btn" onclick="showHome()" title="首页">🏠</button>
+            </div>
+        </header>
+
+        <!-- Home Screen -->
+        <section id="screen-home" class="screen active">
+            <div class="home-hero">
+                <h1>知识面包</h1>
+                <div class="subtitle">超级性价比 · 超级幸运</div>
+                <div class="chapter-card">
+                    <div class="label">当前章节</div>
+                    <div class="title" id="current-chapter-title">艺术概论 · 全部章节</div>
+                    <div class="meta">
+                        <div class="meta-item">📝 <span id="home-qcount">0</span> 道选择题</div>
+                        <div class="meta-item">📚 教材：《艺术概论》王宏建</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chapter-selector">
+                <div class="chapter-selector-title">选择章节</div>
+                <div class="chapter-options"><button class="chapter-opt active" data-chapter="all" onclick="selectChapter('all')">全部章节</button><button class="chapter-opt" data-chapter="1" onclick="selectChapter(1)">绪论</button><button class="chapter-opt" data-chapter="2" onclick="selectChapter(2)">艺术本质论</button><button class="chapter-opt" data-chapter="3" onclick="selectChapter(3)">艺术门类论</button><button class="chapter-opt" data-chapter="4" onclick="selectChapter(4)">艺术发展论</button><button class="chapter-opt" data-chapter="5" onclick="selectChapter(5)">艺术创作论</button><button class="chapter-opt" data-chapter="6" onclick="selectChapter(6)">艺术作品论</button></div>
+            </div>
+
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="icon">✅</div>
+                    <h3>选项打乱</h3>
+                    <p>每题选项顺序随机，避免位置记忆</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">📖</div>
+                    <h3>即时判分</h3>
+                    <p>提交立刻显示正确答案，错了直接进错题本</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🎯</div>
+                    <h3>薄弱点分析</h3>
+                    <p>按知识点分类统计，精准定位盲区</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">📱</div>
+                    <h3>多端适配</h3>
+                    <p>电脑、平板、手机均可流畅刷题</p>
+                </div>
+            </div>
+
+            <button class="btn btn-primary" onclick="startQuiz()">开始刷题</button>
+            <button class="btn btn-secondary" onclick="startRandom50()" id="btn-random50" style="background:linear-gradient(135deg,#F0A2BC 0%,#E27A9C 100%);color:#fff;border:none;box-shadow:0 4px 12px rgba(226,122,156,.38);">🎲 全书随机50题测试</button>
+            <div id="section-picker" style="display:none;margin-top:12px;"></div>
+            <button class="btn btn-secondary" onclick="startFavoriteQuiz()" id="btn-fav-quiz">⭐ 收藏夹（<span id="fav-count">0</span>）</button>
+            <button class="btn btn-secondary" onclick="showWrongBook()" id="btn-wrongbook">📋 错题集</button>
+            <button class="btn btn-secondary" onclick="showHistory()">📊 刷题记录</button>
+            <button class="btn btn-secondary" onclick="startWrongQuiz()" id="btn-wrong" style="display:none;">重做错题（<span id="wrong-count">0</span>）</button>
+        </section>
+
+        <!-- Quiz Screen -->
+        <section id="screen-quiz" class="screen">
+            <div class="quiz-header">
+                <div class="progress-info">
+                    <span class="current">第 <span id="current-num">1</span> / <span id="total-num">0</span> 题</span>
+                    <span>正确 <span id="correct-count">0</span> 题</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress-fill" style="width: 0%"></div>
+                </div>
+            </div>
+
+            <div class="question-card">
+                <button class="fav-btn" id="btn-fav" onclick="toggleFavorite()" title="收藏">☆</button>
+                <span class="category-tag" id="q-category">分类</span>
+                <div class="question-text" id="q-text">题目加载中...</div>
+                <div class="options-list" id="options-list"></div>
+
+                <div class="option-hint" id="option-hint">💡 答对了！点击任意选项可查看该选项背后的知识点</div>
+
+                <div class="explanation" id="explanation">
+                    <div class="explanation-title">📖 解析</div>
+                    <div class="explanation-text" id="explanation-text"></div>
+                </div>
+            </div>
+
+            <div class="quiz-actions">
+                <button class="btn btn-primary" id="btn-submit" onclick="submitAnswer()" disabled>提交答案</button>
+                <button class="btn btn-secondary" id="btn-next" onclick="nextQuestion()" style="display:none;">下一题</button>
+            </div>
+        </section>
+
+        <!-- Result Screen -->
+        <section id="screen-result" class="screen">
+            <div class="result-hero">
+                <div class="score-circle">
+                    <div class="score" id="score-num">0</div>
+                    <div class="total">/ <span id="score-total">0</span></div>
+                </div>
+                <h2 id="result-title">完成刷题！</h2>
+                <div class="result-desc" id="result-desc">继续加油，知识面包陪你进步</div>
+                <div class="result-time" id="result-time"></div>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="value" id="stat-accuracy">0%</div>
+                    <div class="label">正确率</div>
+                </div>
+                <div class="stat-card">
+                    <div class="value" id="stat-correct">0</div>
+                    <div class="label">正确题数</div>
+                </div>
+                <div class="stat-card">
+                    <div class="value" id="stat-wrong">0</div>
+                    <div class="label">错误题数</div>
+                </div>
+            </div>
+
+            <div class="section-card">
+                <h3>🎯 薄弱知识点分析</h3>
+                <div id="weakness-list"></div>
+            </div>
+
+            <div class="section-card">
+                <h3>📝 错题回顾</h3>
+                <div id="mistake-list"></div>
+            </div>
+
+            <div class="action-bar">
+                <button class="btn btn-primary" onclick="startQuiz()">再来一遍</button>
+                <button class="btn btn-secondary" onclick="startWrongQuiz()" id="btn-result-wrong">重做错题</button>
+                <button class="btn btn-secondary" onclick="showWrongBook()">查看错题集</button>
+                <button class="btn btn-secondary" onclick="showHistory()">📊 刷题记录</button>
+                <button class="btn btn-secondary" onclick="showHome()">返回首页</button>
+            </div>
+        </section>
+
+        <!-- History Screen -->
+        <section id="screen-history" class="screen">
+            <div class="section-card">
+                <h3>📈 总体统计</h3>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="value" id="hs-sessions">0</div>
+                        <div class="label">刷题次数</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="value" id="hs-total">0</div>
+                        <div class="label">累计答题</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="value" id="hs-accuracy">—</div>
+                        <div class="label">总体正确率</div>
+                    </div>
+                </div>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="value" id="hs-duration">—</div>
+                        <div class="label">累计用时</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="value" id="hs-streak">0</div>
+                        <div class="label">连续刷题天数</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="value" id="hs-today">0</div>
+                        <div class="label">今日答题</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-card">
+                <h3>📚 各章节正确率</h3>
+                <div id="hist-chapters"></div>
+            </div>
+
+            <div class="section-card">
+                <h3>🕐 刷题记录</h3>
+                <div id="hist-list"></div>
+                <button class="btn btn-secondary btn-danger-outline" id="btn-clear-history" onclick="confirmClearHistory()" style="display:none;">清空刷题记录</button>
+            </div>
+
+            <div class="action-bar">
+                <button class="btn btn-primary" onclick="showHome()">返回首页</button>
+            </div>
+        </section>
+
+        <!-- Wrong Book Screen -->
+        <section id="screen-wrongbook" class="screen">
+            <div class="wb-hero">
+                <div class="wb-count" id="wb-total">0</div>
+                <div class="wb-label">道错题待攻克</div>
+            </div>
+
+            <div class="wb-stats" id="wb-stats"></div>
+
+            <div class="wb-toolbar" id="wb-toolbar">
+                <button class="btn btn-primary" onclick="startWrongQuiz()">开始练习错题</button>
+                <button class="btn btn-secondary" onclick="confirmClearAll()">清空错题集</button>
+            </div>
+
+            <div id="wb-list"></div>
+        </section>
+    </div>
+
+    <div class="toast" id="toast"></div>
+
+    <!-- PP学长水印 -->
+    <div class="pp-watermark">PP学长</div>
+
+    <!-- Confirm dialog -->
+    <div class="wb-confirm" id="wb-confirm" onclick="if(event.target===this)closeConfirm()">
+        <div class="wb-confirm-box">
+            <h4 id="confirm-title">确认操作</h4>
+            <p id="confirm-text">确定要清空所有错题吗？此操作不可撤销。</p>
+            <div class="actions">
+                <button class="btn btn-secondary" onclick="closeConfirm()">取消</button>
+                <button class="btn btn-primary" id="confirm-ok-btn">确定</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // SHA-256（纯JS实现，UTF-8安全）
+        function sha256Hex(str) {
+            function rr(v, a) { return (v >>> a) | (v << (32 - a)); }
+            var ascii = unescape(encodeURIComponent(str));
+            var words = [], result = '', asciiBitLength = ascii.length * 8;
+            var hash = sha256Hex.h = sha256Hex.h || [];
+            var k = sha256Hex.k = sha256Hex.k || [];
+            var primeCounter = k.length, isComposite = {};
+            for (var candidate = 2; primeCounter < 64; candidate++) {
+                if (!isComposite[candidate]) {
+                    for (var i = 0; i < 313; i += candidate) isComposite[i] = candidate;
+                    hash[primeCounter] = (Math.pow(candidate, 0.5) * 4294967296) | 0;
+                    k[primeCounter++] = (Math.pow(candidate, 1 / 3) * 4294967296) | 0;
+                }
+            }
+            ascii += '\x80';
+            while (ascii.length % 64 - 56) ascii += '\x00';
+            for (var i = 0; i < ascii.length; i++) {
+                var j = ascii.charCodeAt(i);
+                if (j >> 8) return '';
+                words[i >> 2] |= j << ((3 - i) % 4) * 8;
+            }
+            words[words.length] = ((asciiBitLength / 4294967296) | 0);
+            words[words.length] = (asciiBitLength);
+            for (var j = 0; j < words.length;) {
+                var w = words.slice(j, j += 16);
+                var oldHash = hash;
+                hash = hash.slice(0, 8);
+                for (var i = 0; i < 64; i++) {
+                    var w15 = w[i - 15], w2 = w[i - 2];
+                    var a = hash[0], e = hash[4];
+                    var temp1 = hash[7]
+                        + (rr(e, 6) ^ rr(e, 11) ^ rr(e, 25))
+                        + ((e & hash[5]) ^ ((~e) & hash[6]))
+                        + k[i]
+                        + (w[i] = (i < 16) ? w[i] : (
+                            w[i - 16]
+                            + (rr(w15, 7) ^ rr(w15, 18) ^ (w15 >>> 3))
+                            + w[i - 7]
+                            + (rr(w2, 17) ^ rr(w2, 19) ^ (w2 >>> 10))
+                        ) | 0);
+                    var temp2 = (rr(a, 2) ^ rr(a, 13) ^ rr(a, 22))
+                        + ((a & hash[1]) ^ (a & hash[2]) ^ (hash[1] & hash[2]));
+                    hash = [(temp1 + temp2) | 0].concat(hash);
+                    hash[4] = (hash[4] + temp1) | 0;
+                }
+                for (var i = 0; i < 8; i++) hash[i] = (hash[i] + oldHash[i]) | 0;
+            }
+            for (var i = 0; i < 8; i++) {
+                for (var j = 3; j + 1; j--) {
+                    var b = (hash[i] >> (j * 8)) & 255;
+                    result += ((b < 16) ? 0 : '') + b.toString(16);
+                }
+            }
+            return result;
+        }
+
+        // ===== Weekly Password System（哈希校验版）=====
+        // 安全说明：本文件只存储各周密码的 SHA-256 哈希值，不含明文密码或生成算法。
+        const PWD_SALT = 'e26afd16b154702f';
+        const WEEK_HASHES = {"2026_38": "32e0f8668150b68ec186597a42881a70b1b6b20f9a43ce2de3abc10ecb7fcaeb", "2026_39": "11b204a94c8349c4af11294f3ea2dafcf192783a3bfeb11f54d8f044f22d1d2e", "2026_40": "7e38083a7420090e0053c82474a6cdc823c2dd8151ecaadd982efca3c6836519", "2026_41": "7b506257f6f4796b3f612b6298bcd7ca5afec938ddae4f5e4ec40f545e61a01c", "2026_42": "e26cb954bb5cb16535acc8b66a33fc09a848eea489d2507f0ae65a4d1501a960", "2026_43": "5c8eeb3dad8513570efce41f564584f64b8fb9159e2225b9ae0e25287cb7da55", "2026_44": "96f2c124f5beacf556672ddf0ed2cfa6a8617510d6df81ee7ec0681fcab4c3c7", "2026_45": "8ddbb09368c988430057038fa9d4a4d10bac538119af21bd7f9ea93cfa4301d7", "2026_46": "2000698eaab9a83de18b1d74c97479bede9bdc0b6ae8f119f6c42cbe3e38eaa8", "2026_47": "65b0b6e85cd3cf8cf62936e7019580e76954163377fd3aca50454ce51a994012", "2026_48": "d8cefeab6cbb9eb4bc2533d4ae88d9f792f9914bd8a46ca1a2467a9154dbbbdf", "2026_49": "c1cab2043bec14d9575a184ad79320e1399fd7b4f354ae911f3c07591e076255", "2026_50": "3a9f933789ebf614520efb5fb49878528ca3e32856189811d8cebd2620f64bdb", "2026_51": "a98a24392678bde75bd4a58fcb60b70ec804c21b5bb9783d5c75519d626a7f7b", "2026_52": "9aea2ef0eb9b36f55adfefc933b18b06999b3649c2b2f06fec9ff680afc3531d", "2026_53": "8e5cff492c675097d4b363c31934415bbf9cfbc7810d641b25128e0927b6f85f", "2027_01": "b95ab06356c4c66201753d6c8cd9f61d9f457460f4d7585ecde2a90ed855cde4", "2027_02": "9ac542c2b7329ed39bcdd6b54da308eb71275ba3a861695eea66d594ac0d8fbc", "2027_03": "0443c64a3cc96b98a3b1c19054b1d4eebd9a7809611ccd9719b923066593fc9e", "2027_04": "cad14942c4ab5140f5bcf72dbbcfc5ca283c5a738901ee9153d13ca39140fc6e", "2027_05": "bc8e518eb637387cf594c59404ee0ef14995cede29f2f0b06e109d7ed69004a6", "2027_06": "01285921ca9ee95b9ee8416cb2b79049a39d826d331684ada0449d8df7de4591", "2027_07": "f28480f29cccf6d17a5e18360dad514964be5dff8a102280f82a7f57e6a41610", "2027_08": "7350995e270f1b9da4030eeab801ef0b558af363705758c8584c898077453de2", "2027_09": "53ee93b3143741b1244dca05e4549d02405fb0e70e3625cb2b5a00f2d29dc388", "2027_10": "a321bf3c8301d3856acb749de75b861f5d2a4043d708d1f225fb0c3132492816", "2027_11": "ddaaf4fb867c61bda9f3d43bcfd56ae01aae2c07f813761865e60fe9ebf25e85", "2027_12": "d836f81d3c6185ab5466d514c78b083bedb83892f02473dd423996f8ca34b19f", "2027_13": "bab7cbd2cd2eac1156dd96044a543cdf27809cfddbc7ebca121a4fca31cd4a93", "2027_14": "3932808e9d78d444973cc43d6f1b3e8c16ecf39b2f0b2f84f200e5176cb7dfdf", "2027_15": "28753e4823596f6f56e7d4bec13274a0dc8f41a7bd78e6852eddaba7265aac0d", "2027_16": "89670778704d3d0815c0abae07f2678a47869cb6e1cbd1394cbb4ff17c53bdb3", "2027_17": "01b7044254d4d9c103d91a4c6c4a8428f188bb71b2d3f3a637ddcf7cd09806bc", "2027_18": "a85d2522b0626a4cde63a0d1b3e6bd0cc5af107dec39eff6e2a9bd02df0c1244", "2027_19": "3987e3b2565968ca45a8cc37001fecaf0873e15e87333c478471ead19e6dc794", "2027_20": "fcf441197e7f32ce89ab9582530966ae399ad103b957e6b1e018d47a788acad5", "2027_21": "31ff4f3a85502ac8d6d73dd22330e36cc4a1798c4c411b66f22b8353273281cd", "2027_22": "c7bfc978f25613e1824d1c7cc83d0d2e2e98a413534e233d1a7826b2e36400f9", "2027_23": "250c88d3a84fb21a8edea40c682f2202745ec434ae63534726a629995a32ea88", "2027_24": "74acb2147a5d8b1890743eb892e92cb3db9f602838d6385784e93cb3a9f0a547", "2027_25": "07cb96ccfd490da3016883982cbd8bc9ec4f54b21e8af450650b213b43dee63c", "2027_26": "d295d90cdfb0a7d3e3ba15d6691cacb636febbd55c3b2f95a601e31656904592", "2027_27": "1cb2b372a11e04bde6e7fd0df4d7054a9c3946616ef3b3913390ac9f1ac99b52", "2027_28": "cf7e4769dc9c2988f12e8c482d303714e1f2f60c3f1eda64e159f48291f45c03", "2027_29": "4b6d059861a572cd06ec488224a06b09dabe6e97415ef3034caca6c4fbf66ade", "2027_30": "c8a74e6d6681cb224a46b9f901be74b9284e1d81be22f5c82976c2234e05bff0", "2027_31": "cfd3f9b2e250cbf5c5dcb67f4498ce28992db4656de6be8efc8d7bb2f9a98792", "2027_32": "102542c1ac5cc35b639aa3b86aa498d272cfed8b11a2de97dcc4e1250e9548f7", "2027_33": "0bb5f832c595ab3b242dc355a8f3d86b2ba04ee9526fe967d00632cc8bd45cfa", "2027_34": "1e034cdfa3cee216236810da4e9c02d03700bd98ee0e2f00378b73a270991f1b", "2027_35": "1a59edf7db225eb595adf8eab973eace0ad3164fb625f0d802e2f9ec77072f0a", "2027_36": "6f285236543c0f377da59a7f1f3b17b0b21024aef4959cbb9c40b5396bce301f", "2027_37": "ab416384d8ad27226232f084a0186c4f71fe329b3beaa8872b3b0e5ed419170d", "2027_38": "d045e9f2d2103cb2323c9aabbb17efd5942ee7e14c1a8ee98bc141dbaf45a851", "2027_39": "d290377a441154384a95f1c6d267eec9522f3dbf93041110272bc4418a20df10", "2027_40": "3404bd4a2a8556260e9bd1faa444b098613450214d5d1142b4e4b7d1d8afe5cf", "2027_41": "fa082f0ad5738fe6c50564d15b9172904d2d38c815cc197bc8fe33fd5d0262eb", "2027_42": "5f54397d214b30f0000d425ee36f5a8985af1ba9942c0d09750e9bb91488c19c", "2027_43": "843367c1525e686990c358cf574836605b75adae177db706d5d2d3ea094df204", "2027_44": "6260f8aa20b4376e6ba98a970d11a3b5354b2da6d5b5ab842af8e7993cef25c6", "2027_45": "d2f7cdccc80915bf99e5de0b5e693803c823d861010f448cfe401c2a25c7bf85", "2027_46": "7539c15276e3f5046cc567fa97ed2c9eea570f23c706ff66e32a6d6250d628b6", "2027_47": "893335362707cc94a97fffd59ab859549eba7cfcddbb43d1f7b498775172c895", "2027_48": "7a0cfe728c66137ae8d515a1a612349888d4ae140279e95b807d7fbb9530ef73", "2027_49": "f8b3f969207f0a7843dc1a5388e3cb1038f015c607dc4dc17b970cb92e82f630", "2027_50": "2187a89c5ed52b4e4fa16e78e02a862970c7d5c03337abefdc2f6794ee5f2b49", "2027_51": "78682ab76b7471d08305626cb769f5e4097077678d8a5f4f4a5a9b4d06286830", "2027_52": "464ae3026cfc9ff0e8e59e7637b5b44fe42c31211d706becca297d7c480936ae", "2028_01": "4fd3010d944e6735c55b9575eae0c33660e5940ed15da6c7da34279dc6551dbd", "2028_02": "f6ea06dcdaa3e2ab8ec26422dfd9644f28b0e4aa8174d03f1b329b7349ddd1cf", "2028_03": "0a449e1592bbfccd908cb77a94595139287438abbb7343ae5ee229886c928893", "2028_04": "5e7fd04a92264181a1a830ed96f83f612a85082af0b78d9552d8484ea4a44084", "2028_05": "5f7b9530ac9d5c5f749c28ebde3bdf7541d139f1030d51a7029e1423191e38df", "2028_06": "e17df97013f614354b81f152c60d98a54a0c52051e678d9558bd9809be6e35bc", "2028_07": "5431e52596949b462e30f3d9d1a42f9dbe8801a8694cb0a65facf585bf7a9b43", "2028_08": "5e9b13cbdd7f9eaeee246dd408341159c4359181f7815ef6551a94463211aec4", "2028_09": "a4c7e42d98a98e10ae6eb688cac2ca3cfa37db06f69fac5559c833caa94ed0c0", "2028_10": "4db69c25dbd27c22b9b031c641b1ed6cf8220d0aea6ce01f8560ea09562a3b2d", "2028_11": "a4cb029a59729d4e6db3a7e2eb5a3eb7d900eca19a81391645a968dee622edd0", "2028_12": "38f4b6cc09eece8734b20cdec86eb9cb1ae62f32f50dad0932be216ca0f0e211", "2028_13": "c4fd0dfaffc7237d97b23c39516c096d25b1711c18f034772507fbd09e88bf45", "2028_14": "4cdcb38a7bf9d63c168c07b60c942a134aec983a3b778256de398dcfe176db9a", "2028_15": "d2f642ec698739395a7ae5579eda5d6c1a3fde0288c44680b2b0c4c3b2930537", "2028_16": "3f7c24f834a641780d9a0ad0cecd4b7ce9920615d6ec4cee01e63cb7f10de0e7", "2028_17": "8ed3e812f0850f5072767e58f16b203f12c7c7322862af135166c1ca811e97cd", "2028_18": "12f78fd204411750b8352f35b9ea493189e7677815aef58a11156b43d28a9a6d", "2028_19": "4b241b7b0f5f89df95c315408ea60e7d5e93844add44caeb1e8fad2a961c9ca5", "2028_20": "eb89249677dc2784d6ab77d371dd98949c722577bfe583cd9ebf4466cfae4e2f", "2028_21": "5ade21894c6154f5c5c013e1763c1c53fff9355440588440d72ea8eeddd5abd6", "2028_22": "e533ada3b5eb450f5c9f419a39008acd1138def6714ea5649ed74857356f8775", "2028_23": "c7ccb78f4c4e70232aa19bdf352129f2c9537bee971dc587013f9f66984f980f", "2028_24": "8bf3be75fe7d84f01ebd0437438b6d3bb63d1b966b665a98874d2bf180d8bb45", "2028_25": "f8ed25463fe5368c62a98c8c8c3046e6edfa7ed14621e125fd316d7fe2837a64", "2028_26": "915a173000e46b34915e14dd891916949015ca263c58442694bc7872a1913218", "2028_27": "6699965c351f42a3c4a6e4292a45372d7f6323136299b9e89f252c24a89fd737", "2028_28": "ff395efc215ab9b0f2625a2e3f805c6be663c64d88b8607f5183bca4f009b634", "2028_29": "005023316c724eaf27c7cf47f6aef39dd94544c3a73867863183a292352d70bc", "2028_30": "e24ada033916b2541f9809391abe65c8bb623f6cd14ccec9a4cf381546bdd125", "2028_31": "bc2db01cf34561263f343dd26051780114e63a8f887954a2418f55c616fd22d2", "2028_32": "945a28309172963199a6ce07a9e5ffb01a1e4dc76c75718f95302649f290a79e", "2028_33": "fb9fb9e8d4eb4d09f4c197f49ea4d6ed5c64a58a9ab34a1a0d10dbf6ecf70b9e", "2028_34": "6b73b0a80edcf119363cd78a1da8ed262b02907d3cf7e2eb47a7becff6240303", "2028_35": "62e1b2185b12cf57e09f1792ef60d8c8bbaa2eb818a229e1ce5fb77c3297bc20", "2028_36": "164515ab52f46d61c755d6f2e68c37354a53eaee0e928100d4b345f44c369da5", "2028_37": "65aaa220848d904669f45e80e251c1388e2a543ff3171ba3a865bc4fd38bb8eb", "2028_38": "872b53f4c35fb57bd6b39630b42d6460dbd243fde1b421119e14a57b287d6d51", "2028_39": "c57c42b9bae70393c194194b76c0239881da61cd82e42b54ec4f43e7855f2be4", "2028_40": "7ac6ef254b0e9a079bec8e50004a748d516d8ba001ce41826e6f7a61716f4a74", "2028_41": "188f85106453504b5a0881e5c4d2047666c93c644de0dd3af034164dd64c7ec9", "2028_42": "422d2e334e0b32c655e0ec0b67bceffc97763b742b280fc1951e5bc0db61d2bc", "2028_43": "f6179306becdf02a82717d23b3ad8f9dbc5c6ef252c46cc8266f888ce0d70ff7", "2028_44": "410c1f444c9d1aa843e717c499889d9f30ef41724f4b13cb2d80812d3f70ff96", "2028_45": "423fd2786d5cdb42c12e5d0ae454c953f717b84ddc5a826c4f04470669d2c4cf", "2028_46": "f3c5552eae5fe783670dda43e0037fc08d579e366894c6ac2912597273632dae", "2028_47": "89a24de923f95e0f217ba1e2f970ae678f5595b25f684b2cd7ada5a6c8e359f1", "2028_48": "eb8ef0510e4b3e52bfdd1e2b93890fb440882c45b9c13687165893551cb505fd", "2028_49": "6cd0cf65df3a7d7d4724a3e7e1ab41a49d247adf573efdc7a813ddd8d285b02d", "2028_50": "7c1ddf93136882d1f0afb4b0c59ee9edfc9827b1eb35321e706c591f1edbdba4", "2028_51": "ff4b09b0402dc0cdb9e8b5a20615144f2e1d60203c2bba8c3db64530bd165b2e", "2028_52": "095d9298d2b0e97ec582642c8d86c1decc89bfd2a944cc8b74f48a5047fee8e9"};
+
+        function getISOWeek() {
+            const d = new Date();
+            d.setHours(0, 0, 0, 0);
+            d.setDate(d.getDate() + 3 - (d.getDay() + 6) % 7);  // 本周的星期四
+            const week1 = new Date(d.getFullYear(), 0, 4);
+            return 1 + Math.round(((d - week1) / 86400000 - 3 + (week1.getDay() + 6) % 7) / 7);
+        }
+
+        function getISOYear() {
+            const d = new Date();
+            d.setHours(0, 0, 0, 0);
+            d.setDate(d.getDate() + 3 - (d.getDay() + 6) % 7);  // ISO周所属年份以周四为准
+            return d.getFullYear();
+        }
+
+        function getWeekRange() {
+            const now = new Date();
+            now.setHours(0, 0, 0, 0);
+            const day = now.getDay() || 7;
+            const monday = new Date(now);
+            monday.setDate(now.getDate() - day + 1);
+            const sunday = new Date(monday);
+            sunday.setDate(monday.getDate() + 6);
+            const fmt = (d) => `${d.getMonth() + 1}月${d.getDate()}日`;
+            return `${fmt(monday)} - ${fmt(sunday)}`;
+        }
+
+        function initPasswordGate() {
+            const stored = sessionStorage.getItem('kb_pwd_verified');
+            const storedWeek = sessionStorage.getItem('kb_pwd_week');
+            const currentWeek = getISOWeek() + '_' + getISOYear();
+            if (stored === 'yes' && storedWeek === currentWeek) {
+                document.getElementById('pwd-gate').classList.add('hide');
+                return;
+            }
+            document.getElementById('pwd-week-info').textContent = '本周：' + getWeekRange();
+            setTimeout(() => document.getElementById('pwd-input').focus(), 100);
+            document.getElementById('pwd-input').addEventListener('keydown', function(e) {
+                if (e.key === 'Enter') verifyPassword();
+            });
+        }
+
+        function checkPwdInput() {
+            const input = document.getElementById('pwd-input');
+            input.value = input.value.replace(/\s/g, '');
+        }
+
+        // 防爆破：连续输错5次锁定30秒
+        let pwdFailCount = 0;
+        let pwdLockUntil = 0;
+
+        function verifyPassword() {
+            const input = document.getElementById('pwd-input');
+            if (Date.now() < pwdLockUntil) return;
+            const entered = input.value.trim();
+            const key = getISOYear() + '_' + getISOWeek();
+            const expected = WEEK_HASHES[key];
+            if (!expected) {
+                document.getElementById('pwd-week-info').textContent = '密码表已过期，请联系PP学长获取新密码';
+                return;
+            }
+            if (sha256Hex(PWD_SALT + entered) === expected) {
+                sessionStorage.setItem('kb_pwd_verified', 'yes');
+                sessionStorage.setItem('kb_pwd_week', getISOWeek() + '_' + getISOYear());
+                document.getElementById('pwd-gate').classList.add('hide');
+            } else {
+                pwdFailCount++;
+                if (pwdFailCount >= 5) {
+                    pwdLockUntil = Date.now() + 30000;
+                    pwdFailCount = 0;
+                    document.getElementById('pwd-week-info').textContent = '尝试次数过多，请30秒后再试';
+                }
+                input.classList.add('error');
+                setTimeout(() => input.classList.remove('error'), 400);
+                input.value = '';
+                input.focus();
+            }
+        }
+
+        // ===== Quiz State =====
+        let questions = [];
+        let currentIndex = 0;
+        let selectedOption = -1;
+        let answered = false;
+        let userAnswers = [];
+        let wrongQuestions = [];
+        let isWrongMode = false;
+
+        let favorites = [];
+        const FAV_KEY = 'artTheory_favorites';
+        function loadFavorites() {
+            try {
+                const d = localStorage.getItem(FAV_KEY);
+                favorites = d ? JSON.parse(d) : [];
+            } catch(e) { favorites = []; }
+        }
+        function saveFavorites() {
+            try { localStorage.setItem(FAV_KEY, JSON.stringify(favorites)); } catch(e) {}
+        }
+        function getFavKey(q) { return (q.chapter||'') + '||' + q.question; }
+        function isFavorited(q) {
+            const k = getFavKey(q);
+            return favorites.some(f => getFavKey(f) === k);
+        }
+        function toggleFavorite() {
+            const q = questions[currentIndex];
+            const k = getFavKey(q);
+            const idx = favorites.findIndex(f => getFavKey(f) === k);
+            if (idx >= 0) {
+                favorites.splice(idx, 1);
+                showToast('已取消收藏');
+            } else {
+                favorites.push(q);
+                showToast('已收藏 ⭐');
+            }
+            saveFavorites();
+            updateFavBtn();
+            updateFavCount();
+        }
+        function updateFavBtn() {
+            const q = questions[currentIndex];
+            const btn = document.getElementById('btn-fav');
+            if (!btn) return;
+            btn.textContent = isFavorited(q) ? '★' : '☆';
+            btn.classList.toggle('active', isFavorited(q));
+        }
+        function updateFavCount() {
+            const el = document.getElementById('fav-count');
+            if (el) el.textContent = favorites.length;
+        }
+        function startFavoriteQuiz() {
+            loadFavorites();
+            if (favorites.length === 0) { showToast('收藏夹是空的，先点题目右上角⭐收藏吧'); return; }
+            questions = JSON.parse(JSON.stringify(favorites));
+            // 打乱顺序
+            for (let i = questions.length-1; i > 0; i--) {
+                const j = Math.floor(Math.random()*(i+1));
+                [questions[i],questions[j]] = [questions[j],questions[i]];
+            }
+            currentIndex = 0; userAnswers = [];
+            isWrongMode = false;
+            quizStartTime = Date.now();
+            document.getElementById('total-num').textContent = questions.length;
+            showScreen('screen-quiz');
+            renderQuestion();
+        }
+        function renderWrongRank() {
+            loadWrongQuestions();
+            const byCh = {};
+            wrongQuestions.forEach(q => {
+                const c = q.chapter || 0;
+                byCh[c] = (byCh[c]||0) + 1;
+            });
+            const arr = Object.entries(byCh).sort((a,b)=>b[1]-a[1]);
+            const max = arr.length ? arr[0][1] : 1;
+            const names = CHAPTER_NAMES || {};
+            let html = '<h3 style="margin:16px 0 8px;">📊 错题榜单（按章节）</h3>';
+            if (!arr.length) html += '<p style="color:#999;">暂无错题</p>';
+            arr.forEach(([ch,cnt],i) => {
+                const pct = Math.round(cnt/max*100);
+                const name = names[ch] || ('第'+ch+'章');
+                html += `<div class="wrong-rank"><div style="display:flex;justify-content:space-between;"><span>${i+1}. ${name}</span><span>${cnt}题</span></div><div class="wrong-rank-bar"><div class="wrong-rank-fill" style="width:${pct}%"></div></div></div>`;
+            });
+            return html;
+        }
+
+        let selectedChapter = 'all';
+        let quizStartTime = 0;
+
+        const letters = ['A', 'B', 'C', 'D'];
+
+        function init() {
+            if (typeof QUESTIONS === 'undefined') {
+                showToast('题库加载失败，请检查 questions.js 文件');
+                return;
+            }
+            questions = JSON.parse(JSON.stringify(QUESTIONS));
+            updateHomeCount();
+            loadWrongQuestions();
+            updateWrongButton();
+            loadFavorites();
+            updateFavCount();
+        }
+
+        // Initialize password gate first, then quiz
+        initPasswordGate();
+        init();
+
+        function selectChapter(ch) {
+            selectedChapter = ch;
+            document.querySelectorAll('.chapter-opt').forEach(btn => {
+                btn.classList.toggle('active', btn.dataset.chapter == String(ch));
+            });
+            updateHomeCount();
+        }
+
+        function updateHomeCount() {
+            let filtered;
+            let title;
+            if (selectedChapter === 'all') {
+                filtered = QUESTIONS;
+                title = '艺术概论 · 全部章节';
+            } else {
+                filtered = QUESTIONS.filter(q => q.chapter == selectedChapter);
+                title = '艺术概论 · ' + (CHAPTER_NAMES[String(selectedChapter)] || ('第' + selectedChapter + '章'));
+            }
+            document.getElementById('home-qcount').textContent = filtered.length;
+            document.getElementById('current-chapter-title').textContent = title;
+            // 随机50按钮：全部章节=全书随机50，具体章节=本章随机50
+            const r50 = document.getElementById('btn-random50');
+            if (r50) r50.innerHTML = (selectedChapter === 'all') ? '🎲 全书随机50题测试' : '🎲 本章随机50题测试';
+            renderSectionPicker(filtered);
+        }
+
+        function renderSectionPicker(pool) {
+            const box = document.getElementById('section-picker');
+            if (selectedChapter === 'all' || pool.length === 0) { box.style.display='none'; box.innerHTML=''; return; }
+            const sections = {"2": [{"name": "艺术的社会本质", "start": 1, "end": 70}, {"name": "艺术的认识本质", "start": 71, "end": 120}, {"name": "艺术的审美本质", "start": 121, "end": 170}], "3": [{"name": "艺术门类（第一、二节）", "start": 1, "end": 100}, {"name": "艺术门类（第二节续及第三节）", "start": 101, "end": 130}], "4": [{"name": "艺术发展（第一、二节）", "start": 1, "end": 70}, {"name": "艺术发展（第三节）", "start": 71, "end": 100}], "5": [{"name": "艺术家与创作过程", "start": 1, "end": 20}, {"name": "创作方法·流派·思潮", "start": 21, "end": 50}], "6": [{"name": "艺术作品论（第一、二节）", "start": 1, "end": 20}]};
+            const secs = sections[String(selectedChapter)] || [];
+            // 点击“按主题分节练习”才展开各节按钮
+            box.dataset.sections = JSON.stringify(secs);
+            box.innerHTML = '<button class="btn btn-secondary" style="font-size:14px;padding:8px 18px;" onclick="toggleSections(this)">📚 按主题分节练习<span style="font-size:11px;opacity:.7;margin-left:6px;">点击展开</span></button>';
+            box.style.display = 'block';
+        }
+
+        function toggleSections(btn) {
+            const box = document.getElementById('section-picker');
+            let inner = document.getElementById('section-buttons');
+            if (!inner) {
+                const secs = JSON.parse(box.dataset.sections || '[]');
+                let h = '<div id="section-buttons" style="margin-top:10px;">';
+                h += '<div style="font-size:13px;color:#666;margin-bottom:6px;">按主题分节随机练习：</div><div style="display:flex;flex-wrap:wrap;gap:6px;">';
+                secs.forEach(function(sec, i) {
+                    h += '<button class="btn btn-secondary" style="font-size:13px;padding:6px 12px;" onclick="startSectionQuiz('+i+')">'+sec.name+'('+(sec.end-sec.start+1)+'题)</button>';
+                });
+                h += '</div></div>';
+                box.insertAdjacentHTML('beforeend', h);
+                if (btn) btn.innerHTML = '📚 按主题分节练习<span style="font-size:11px;opacity:.7;margin-left:6px;">点击收起</span>';
+            } else {
+                inner.remove();
+                if (btn) btn.innerHTML = '📚 按主题分节练习<span style="font-size:11px;opacity:.7;margin-left:6px;">点击展开</span>';
+            }
+        }
+
+        function startSectionQuiz(secIdx) {
+            isWrongMode = false; currentIndex = 0; selectedOption = -1; answered = false;
+            userAnswers = []; quizStartTime = Date.now();
+            let pool = QUESTIONS.filter(q => q.chapter == selectedChapter);
+            let quizPool;
+            if (secIdx === -1) { quizPool = pool; }
+            else {
+                const sections = {"2": [{"name": "艺术的社会本质", "start": 1, "end": 70}, {"name": "艺术的认识本质", "start": 71, "end": 120}, {"name": "艺术的审美本质", "start": 121, "end": 170}], "3": [{"name": "艺术门类（第一、二节）", "start": 1, "end": 100}, {"name": "艺术门类（第二节续及第三节）", "start": 101, "end": 130}], "4": [{"name": "艺术发展（第一、二节）", "start": 1, "end": 70}, {"name": "艺术发展（第三节）", "start": 71, "end": 100}], "5": [{"name": "艺术家与创作过程", "start": 1, "end": 20}, {"name": "创作方法·流派·思潮", "start": 21, "end": 50}], "6": [{"name": "艺术作品论（第一、二节）", "start": 1, "end": 20}]};
+                const sec = sections[String(selectedChapter)][secIdx];
+                quizPool = pool.slice(sec.start-1, sec.end);
+            }
+            questions = JSON.parse(JSON.stringify(quizPool));
+            shuffleArray(questions);
+            questions.forEach(q => shuffleOptions(q));
+            document.getElementById('total-num').textContent = questions.length;
+            showScreen('screen-quiz'); renderQuestion();
+        }
+
+        function startRandom50() {
+            isWrongMode = false;
+            currentIndex = 0;
+            selectedOption = -1;
+            answered = false;
+            userAnswers = [];
+            quizStartTime = Date.now();
+
+            // 全部章节=全书随机50；具体章节=本章随机50
+            const base = (selectedChapter === 'all') ? QUESTIONS : QUESTIONS.filter(q => q.chapter == selectedChapter);
+            const pool = shuffleArray([...base]).slice(0, 50);
+            questions = JSON.parse(JSON.stringify(pool));
+            questions.forEach(q => shuffleOptions(q));
+
+            document.getElementById('total-num').textContent = questions.length;
+            showScreen('screen-quiz');
+            renderQuestion();
+        }
+
+        function shuffleArray(array) {
+            for (let i = array.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [array[i], array[j]] = [array[j], array[i]];
+            }
+            return array;
+        }
+
+        function shuffleOptions(q) {
+            const correctText = q.options[q.answer];
+            if (q.optionNotes) {
+                const pairs = q.options.map((opt, i) => ({ opt, note: q.optionNotes[i] }));
+                shuffleArray(pairs);
+                q.options = pairs.map(p => p.opt);
+                q.optionNotes = pairs.map(p => p.note);
+            } else {
+                shuffleArray(q.options);
+            }
+            q.answer = q.options.indexOf(correctText);
+        }
+
+        function startQuiz() {
+            isWrongMode = false;
+            currentIndex = 0;
+            selectedOption = -1;
+            answered = false;
+            userAnswers = [];
+            quizStartTime = Date.now();
+
+            // Filter by selected chapter and shuffle
+            let pool = selectedChapter === 'all' 
+                ? QUESTIONS 
+                : QUESTIONS.filter(q => q.chapter == selectedChapter);
+            questions = JSON.parse(JSON.stringify(pool));
+            shuffleArray(questions);
+            questions.forEach(q => shuffleOptions(q));
+
+            document.getElementById('total-num').textContent = questions.length;
+            showScreen('screen-quiz');
+            renderQuestion();
+        }
+
+        function startWrongQuiz() {
+            loadWrongQuestions();
+            if (wrongQuestions.length === 0) {
+                showToast('暂无错题，先刷一遍吧！');
+                return;
+            }
+            isWrongMode = true;
+            currentIndex = 0;
+            selectedOption = -1;
+            answered = false;
+            userAnswers = [];
+            quizStartTime = Date.now();
+
+            questions = JSON.parse(JSON.stringify(wrongQuestions));
+            questions.forEach(q => shuffleOptions(q));
+
+            document.getElementById('total-num').textContent = questions.length;
+            showScreen('screen-quiz');
+            renderQuestion();
+        }
+
+        function renderQuestion() {
+            const q = questions[currentIndex];
+            selectedOption = -1;
+            answered = false;
+
+            document.getElementById('current-num').textContent = currentIndex + 1;
+            document.getElementById('q-category').textContent = CHAPTER_NAMES[q.chapter] || ('第'+q.chapter+'章');
+            document.getElementById('q-text').textContent = q.question;
+            document.getElementById('correct-count').textContent = userAnswers.filter(a => a.isCorrect).length;
+            updateFavBtn();
+            document.getElementById('progress-fill').style.width = ((currentIndex / questions.length) * 100) + '%';
+
+            const list = document.getElementById('options-list');
+            list.innerHTML = '';
+            q.options.forEach((opt, idx) => {
+                const div = document.createElement('div');
+                div.className = 'option';
+                div.dataset.idx = idx;
+                div.onclick = () => selectOption(idx);
+                div.innerHTML = `
+                    <div class="option-letter">${letters[idx]}</div>
+                    <div class="option-text">${opt}</div>
+                `;
+                list.appendChild(div);
+            });
+
+            document.getElementById('explanation').classList.remove('show');
+            document.getElementById('option-hint').classList.remove('show');
+            document.getElementById('btn-submit').disabled = true;
+            document.getElementById('btn-submit').style.display = 'block';
+            document.getElementById('btn-submit').textContent = '提交答案';
+            document.getElementById('btn-next').style.display = 'none';
+        }
+
+        function selectOption(idx) {
+            if (answered) return;
+            selectedOption = idx;
+            document.getElementById('btn-submit').disabled = false;
+
+            const options = document.querySelectorAll('.option');
+            options.forEach((opt, i) => {
+                opt.classList.toggle('selected', i === idx);
+            });
+        }
+
+        function submitAnswer() {
+            if (selectedOption === -1 || answered) return;
+            answered = true;
+
+            const q = questions[currentIndex];
+            const isCorrect = selectedOption === q.answer;
+
+            userAnswers.push({
+                questionId: q.id,
+                selected: selectedOption,
+                correct: q.answer,
+                isCorrect: isCorrect,
+                question: q
+            });
+
+            if (!isCorrect) {
+                addWrongQuestion(q);
+            } else if (isWrongMode) {
+                removeWrongQuestionSilent(q);
+            }
+
+            const options = document.querySelectorAll('.option');
+            options.forEach((opt, i) => {
+                opt.classList.add('disabled');
+                opt.classList.remove('selected');
+                if (i === q.answer) {
+                    opt.classList.add('correct');
+                } else if (i === selectedOption && !isCorrect) {
+                    opt.classList.add('wrong');
+                }
+            });
+
+            document.getElementById('option-hint').classList.remove('show');
+            document.getElementById('explanation').classList.remove('show');
+
+            document.getElementById('btn-submit').style.display = 'none';
+            document.getElementById('btn-next').style.display = 'block';
+
+            if (currentIndex === questions.length - 1) {
+                document.getElementById('btn-next').textContent = '查看结果';
+            } else {
+                document.getElementById('btn-next').textContent = '下一题';
+            }
+        }
+
+        function toggleOptionNote(idx) {
+            const opt = document.querySelectorAll('.option')[idx];
+            if (!opt) return;
+            const note = opt.querySelector('.option-note');
+            if (!note) return;
+            note.classList.toggle('show');
+        }
+
+        function nextQuestion() {
+            if (currentIndex < questions.length - 1) {
+                currentIndex++;
+                renderQuestion();
+            } else {
+                showResult();
+            }
+        }
+
+        function showResult() {
+            showScreen('screen-result');
+            saveHistoryRecord();
+
+            const total = questions.length;
+            const correct = userAnswers.filter(a => a.isCorrect).length;
+            const wrong = total - correct;
+            const accuracy = Math.round((correct / total) * 100);
+
+            document.getElementById('score-num').textContent = correct;
+            document.getElementById('score-total').textContent = total;
+            document.getElementById('stat-accuracy').textContent = accuracy + '%';
+            document.getElementById('stat-correct').textContent = correct;
+            document.getElementById('stat-wrong').textContent = wrong;
+
+            const durSec = quizStartTime ? Math.max(1, Math.round((Date.now() - quizStartTime) / 1000)) : 0;
+            document.getElementById('result-time').textContent = '⏱ 本次用时 ' + fmtDuration(durSec) + ' · 平均每题 ' + Math.max(1, Math.round(durSec / total)) + ' 秒';
+
+            // Title
+            let title = '完成刷题！';
+            let desc = '继续加油，知识面包陪你进步';
+            if (accuracy >= 90) {
+                title = '太棒了！🎉';
+                desc = '基础非常扎实，继续保持！';
+            } else if (accuracy >= 70) {
+                title = '表现不错！👍';
+                desc = '大部分知识点已掌握，再巩固一下细节';
+            } else if (accuracy >= 50) {
+                title = '还需努力 💪';
+                desc = '建议结合教材原文，重点突破薄弱点';
+            } else {
+                title = '从头再来吧 🍞';
+                desc = '别灰心，错题多刷几遍';
+            }
+            document.getElementById('result-title').textContent = title;
+            document.getElementById('result-desc').textContent = desc;
+
+            // Weakness analysis
+            const categoryStats = {};
+            userAnswers.forEach(a => {
+                const cat = a.question.category;
+                if (!categoryStats[cat]) {
+                    categoryStats[cat] = { total: 0, wrong: 0 };
+                }
+                categoryStats[cat].total++;
+                if (!a.isCorrect) categoryStats[cat].wrong++;
+            });
+
+            const weaknessList = document.getElementById('weakness-list');
+            weaknessList.innerHTML = '';
+            const weaknessData = Object.entries(categoryStats)
+                .map(([cat, stat]) => ({
+                    cat,
+                    wrong: stat.wrong,
+                    total: stat.total,
+                    rate: Math.round((stat.wrong / stat.total) * 100)
+                }))
+                .sort((a, b) => b.rate - a.rate);
+
+            if (weaknessData.length === 0) {
+                weaknessList.innerHTML = '<div class="empty-state"><div class="emoji">🍞</div><p>暂无数据</p></div>';
+            } else {
+                weaknessData.forEach(item => {
+                    const div = document.createElement('div');
+                    div.className = 'weakness-item';
+                    div.innerHTML = `
+                        <div class="weakness-info">
+                            <div class="weakness-name">${item.cat}</div>
+                            <div class="weakness-detail">共 ${item.total} 题，错 ${item.wrong} 题</div>
+                        </div>
+                        <div class="weakness-rate">${item.rate}%</div>
+                    `;
+                    weaknessList.appendChild(div);
+                });
+            }
+
+            // Mistake review
+            const mistakeList = document.getElementById('mistake-list');
+            mistakeList.innerHTML = '';
+            const mistakes = userAnswers.filter(a => !a.isCorrect);
+            const wr = document.getElementById('wrongRankContainer');
+            if (wr) wr.innerHTML = renderWrongRank();
+            document.getElementById('btn-result-wrong').style.display = mistakes.length > 0 ? 'block' : 'none';
+
+            if (mistakes.length === 0) {
+                mistakeList.innerHTML = '<div class="empty-state"><div class="emoji">🎉</div><p>太厉害了，没有错题！</p></div>';
+            } else {
+                mistakes.forEach((a, idx) => {
+                    const q = a.question;
+                    const div = document.createElement('div');
+                    div.className = 'mistake-item';
+                    div.innerHTML = `
+                        <div class="mistake-q"><span style="color:var(--brand-dark);font-weight:900">${idx + 1}.</span> ${q.question}</div>
+                        <div class="mistake-answer">
+                            你的答案：<span class="wrong-text">${letters[a.selected]}. ${q.options[a.selected]}</span>
+                            正确答案：<span class="right-text">${letters[a.correct]}. ${q.options[a.correct]}</span>
+                        </div>
+                    `;
+                    mistakeList.appendChild(div);
+                });
+            }
+
+            updateWrongButton();
+        }
+
+        function addWrongQuestion(q) {
+            loadWrongQuestions();
+            const key = (q.chapter || '') + '||' + q.question;
+            const exists = wrongQuestions.find(wq => (wq.chapter||'') + '||' + wq.question === key);
+            if (!exists) {
+                wrongQuestions.push(q);
+                saveWrongQuestions();
+            }
+        }
+
+        function loadWrongQuestions() {
+            try {
+                const data = localStorage.getItem('artTheory_wrongQuestions');
+                if (data) {
+                    wrongQuestions = JSON.parse(data);
+                } else {
+                    wrongQuestions = [];
+                }
+            } catch (e) {
+                wrongQuestions = [];
+            }
+        }
+
+        function saveWrongQuestions() {
+            try {
+                localStorage.setItem('artTheory_wrongQuestions', JSON.stringify(wrongQuestions));
+            } catch (e) {}
+        }
+
+        function updateWrongButton() {
+            loadWrongQuestions();
+            const count = wrongQuestions.length;
+            const btn = document.getElementById('btn-wrong');
+            const wc = document.getElementById('wrong-count');
+            if (count > 0) {
+                btn.style.display = 'block';
+                if (wc) wc.textContent = count;
+            } else {
+                btn.style.display = 'none';
+            }
+            // Update header badge
+            const badge = document.getElementById('header-wb-badge');
+            if (badge) {
+                if (count > 0) {
+                    badge.textContent = count > 99 ? '99+' : count;
+                    badge.classList.remove('hidden');
+                } else {
+                    badge.classList.add('hidden');
+                }
+            }
+        }
+
+        function showWrongBook() {
+            loadWrongQuestions();
+            renderWrongBook();
+            showScreen('screen-wrongbook');
+        }
+
+        function renderWrongBook() {
+            loadWrongQuestions();
+            const total = wrongQuestions.length;
+            document.getElementById('wb-total').textContent = total;
+
+            // Stats by category
+            const catMap = {};
+            wrongQuestions.forEach(q => {
+                const catName = CHAPTER_NAMES[q.chapter] || ('第'+q.chapter+'章');
+                if (!catMap[catName]) catMap[catName] = 0;
+                catMap[catName]++;
+            });
+
+            const statsDiv = document.getElementById('wb-stats');
+            statsDiv.innerHTML = '';
+            Object.entries(catMap).forEach(([cat, cnt]) => {
+                const tag = document.createElement('div');
+                tag.className = 'wb-tag';
+                tag.innerHTML = `${cat} <span class="tag-count">${cnt}</span>`;
+                statsDiv.appendChild(tag);
+            });
+
+            // Toolbar visibility
+            const toolbar = document.getElementById('wb-toolbar');
+            toolbar.style.display = total > 0 ? 'flex' : 'none';
+
+            // List
+            const listDiv = document.getElementById('wb-list');
+            listDiv.innerHTML = '';
+
+            if (total === 0) {
+                listDiv.innerHTML = '<div class="empty-state"><div class="emoji">🎉</div><p>错题集是空的，快去刷题攒几道吧！</p></div>';
+                return;
+            }
+
+            wrongQuestions.forEach((q, idx) => {
+                const item = document.createElement('div');
+                item.className = 'wb-item';
+                let optsHtml = '';
+                q.options.forEach((opt, i) => {
+                    if (i === q.answer) {
+                        optsHtml += `<div class="wb-opt right"><div class="opt-letter">${letters[i]}</div><div>${opt} ✓</div></div>`;
+                    }
+                });
+                item.innerHTML = `
+                    <div class="wb-item-header">
+                        <span class="wb-item-cat">${CHAPTER_NAMES[q.chapter] || ("第"+q.chapter+"章")}</span>
+                        <span class="wb-item-num">第 ${idx + 1} 题</span>
+                    </div>
+                    <div class="wb-item-q">${q.question}</div>
+                    <div class="wb-item-opts">${optsHtml}</div>
+                    <div class="wb-item-footer">
+                        <button class="wb-mini-btn mastered" onclick="removeWrongQuestion(${idx})">已掌握，移除</button>
+                    </div>
+                `;
+                listDiv.appendChild(item);
+            });
+        }
+
+        function removeWrongQuestion(idx) {
+            loadWrongQuestions();
+            wrongQuestions.splice(idx, 1);
+            saveWrongQuestions();
+            renderWrongBook();
+            updateWrongButton();
+            showToast('已从错题集移除');
+        }
+
+        function removeWrongQuestionSilent(q) {
+            loadWrongQuestions();
+            const key = (q.chapter || '') + '||' + q.question;
+            wrongQuestions = wrongQuestions.filter(wq => (wq.chapter||'') + '||' + wq.question !== key);
+            saveWrongQuestions();
+            updateWrongButton();
+        }
+
+        function confirmClearAll() {
+            document.getElementById('confirm-title').textContent = '清空错题集';
+            document.getElementById('confirm-text').textContent = '确定要清空所有错题吗？此操作不可撤销。';
+            document.getElementById('confirm-ok-btn').onclick = clearAllWrong;
+            document.getElementById('wb-confirm').classList.add('show');
+        }
+
+        function clearAllWrong() {
+            wrongQuestions = [];
+            saveWrongQuestions();
+            renderWrongBook();
+            updateWrongButton();
+            closeConfirm();
+            showToast('错题集已清空');
+        }
+
+        function closeConfirm() {
+            document.getElementById('wb-confirm').classList.remove('show');
+        }
+
+        function showHome() {
+            showScreen('screen-home');
+            updateWrongButton();
+        }
+
+        function showScreen(id) {
+            document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+            document.getElementById(id).classList.add('active');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            toast.textContent = msg;
+            toast.classList.add('show');
+            setTimeout(() => toast.classList.remove('show'), 2000);
+        }
+
+// ===== Practice History (刷题记录) =====
+        const HISTORY_KEY = 'knowledgeBread_history_art';
+        const CHAPTER_NAMES = { '1': '绪论', '2': '艺术本质论', '3': '艺术门类论', '4': '艺术发展论', '5': '艺术创作论', '6': '艺术作品论' };
+        let historyList = [];
+        let historyExpandedId = null;
+
+        function loadHistory() {
+            try {
+                historyList = JSON.parse(localStorage.getItem(HISTORY_KEY)) || [];
+            } catch (e) { historyList = []; }
+            return historyList;
+        }
+
+        function saveHistoryList() {
+            try { localStorage.setItem(HISTORY_KEY, JSON.stringify(historyList)); } catch (e) {}
+        }
+
+        function saveHistoryRecord() {
+            try {
+                const total = userAnswers.length;
+                if (total === 0) return;
+                const correct = userAnswers.filter(a => a.isCorrect).length;
+                const endTime = Date.now();
+                const durationSec = quizStartTime ? Math.max(1, Math.round((endTime - quizStartTime) / 1000)) : 0;
+                const chapterLabel = isWrongMode
+                    ? '错题重练'
+                    : (selectedChapter === 'all' ? '全部章节' : (CHAPTER_NAMES[String(selectedChapter)] || '第' + selectedChapter + '章'));
+                const answers = userAnswers.map(a => {
+                    const base = { id: a.questionId, chapter: a.question.chapter, category: a.question.category, isCorrect: a.isCorrect };
+                    if (!a.isCorrect) {
+                        base.questionText = a.question.question;
+                        base.selectedText = (a.question.options[a.selected] !== undefined ? letters[a.selected] + '. ' : '') + (a.question.options[a.selected] || '');
+                        base.correctText = letters[a.correct] + '. ' + (a.question.options[a.correct] || '');
+                    }
+                    return base;
+                });
+                const rec = {
+                    id: endTime,
+                    ts: endTime,
+                    durationSec: durationSec,
+                    mode: isWrongMode ? 'wrong' : 'quiz',
+                    modeLabel: isWrongMode ? '🔁 错题重练' : '📝 常规刷题',
+                    chapterLabel: chapterLabel,
+                    total: total,
+                    correct: correct,
+                    wrong: total - correct,
+                    accuracy: Math.round((correct / total) * 100),
+                    answers: answers
+                };
+                loadHistory();
+                historyList.unshift(rec);
+                if (historyList.length > 60) historyList = historyList.slice(0, 60);
+                saveHistoryList();
+            } catch (e) {}
+        }
+
+        function fmtDuration(sec) {
+            sec = Math.max(0, Math.round(sec || 0));
+            if (sec < 60) return sec + '秒';
+            if (sec < 3600) return Math.floor(sec / 60) + '分' + (sec % 60 ? (sec % 60) + '秒' : '');
+            return Math.floor(sec / 3600) + '小时' + (Math.round((sec % 3600) / 60) || 1) + '分';
+        }
+
+        function fmtTs(ts) {
+            const d = new Date(ts);
+            const now = new Date();
+            const md = (d.getMonth() + 1) + '月' + d.getDate() + '日';
+            const hm = String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0');
+            return (d.getFullYear() !== now.getFullYear() ? d.getFullYear() + '年' : '') + md + ' ' + hm;
+        }
+
+        function dateKey(ts) {
+            const d = new Date(ts);
+            return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate();
+        }
+
+        function showHistory() {
+            historyExpandedId = null;
+            renderHistory();
+            showScreen('screen-history');
+        }
+
+        function renderHistory() {
+            loadHistory();
+
+            // 总体统计
+            const totalAns = historyList.reduce((s, r) => s + r.total, 0);
+            const totalCorrect = historyList.reduce((s, r) => s + r.correct, 0);
+            const totalDur = historyList.reduce((s, r) => s + (r.durationSec || 0), 0);
+            document.getElementById('hs-sessions').textContent = historyList.length;
+            document.getElementById('hs-total').textContent = totalAns;
+            document.getElementById('hs-accuracy').textContent = totalAns ? Math.round((totalCorrect / totalAns) * 100) + '%' : '—';
+            document.getElementById('hs-duration').textContent = totalAns ? fmtDuration(totalDur) : '—';
+
+            // 今日答题 + 连续天数
+            const todayKey = dateKey(Date.now());
+            const todayAns = historyList.filter(r => dateKey(r.ts) === todayKey).reduce((s, r) => s + r.total, 0);
+            document.getElementById('hs-today').textContent = todayAns;
+            const daySet = new Set(historyList.map(r => dateKey(r.ts)));
+            let streak = 0;
+            const cursor = new Date();
+            if (!daySet.has(dateKey(cursor.getTime()))) cursor.setDate(cursor.getDate() - 1);
+            while (daySet.has(dateKey(cursor.getTime()))) {
+                streak++;
+                cursor.setDate(cursor.getDate() - 1);
+            }
+            document.getElementById('hs-streak').textContent = streak;
+
+            // 章节正确率
+            const chStats = {};
+            historyList.forEach(r => (r.answers || []).forEach(a => {
+                if (!chStats[a.chapter]) chStats[a.chapter] = { total: 0, correct: 0 };
+                chStats[a.chapter].total++;
+                if (a.isCorrect) chStats[a.chapter].correct++;
+            }));
+            const chDiv = document.getElementById('hist-chapters');
+            chDiv.innerHTML = '';
+            const chEntries = Object.entries(chStats).sort((a, b) => Number(a[0]) - Number(b[0]));
+            if (chEntries.length === 0) {
+                chDiv.innerHTML = '<div class="empty-state"><div class="emoji">📊</div><p>完成一次刷题后，这里会显示各章节的正确率</p></div>';
+            } else {
+                chEntries.forEach(([ch, st]) => {
+                    const rate = Math.round((st.correct / st.total) * 100);
+                    const row = document.createElement('div');
+                    row.className = 'ch-row';
+                    row.innerHTML = `
+                        <div class="ch-row-top">
+                            <span class="ch-name">${CHAPTER_NAMES[ch] || '第' + ch + '章'}</span>
+                            <span class="ch-rate">${st.correct}/${st.total} · ${rate}%</span>
+                        </div>
+                        <div class="ch-bar"><div class="ch-bar-fill" style="width:${rate}%"></div></div>
+                    `;
+                    chDiv.appendChild(row);
+                });
+            }
+
+            // 记录列表
+            const listDiv = document.getElementById('hist-list');
+            listDiv.innerHTML = '';
+            document.getElementById('btn-clear-history').style.display = historyList.length > 0 ? 'block' : 'none';
+            if (historyList.length === 0) {
+                listDiv.innerHTML = '<div class="empty-state"><div class="emoji">🕐</div><p>还没有刷题记录<br>完成一次刷题后自动保存</p></div>';
+                return;
+            }
+            historyList.forEach((r, idx) => {
+                const item = document.createElement('div');
+                item.className = 'hist-item';
+                const accCls = r.accuracy >= 80 ? 'good' : (r.accuracy >= 60 ? 'mid' : 'bad');
+                let html = `
+                    <div class="hist-item-header">
+                        <span class="hist-mode">${r.modeLabel}</span>
+                        <span class="hist-date">第 ${historyList.length - idx} 次 · ${fmtTs(r.ts)}</span>
+                    </div>
+                    <div class="hist-item-main">
+                        <div class="hist-summary">
+                            ${r.chapterLabel} · 共 ${r.total} 题<br>
+                            对 <b style="color:var(--success)">${r.correct}</b> · 错 <b style="color:var(--error)">${r.wrong}</b> · 用时 ${fmtDuration(r.durationSec)}
+                        </div>
+                        <div class="hist-acc ${accCls}">${r.accuracy}%</div>
+                    </div>
+                `;
+                if (historyExpandedId === r.id) {
+                    html += renderHistoryDetail(r);
+                }
+                item.innerHTML = html;
+                item.onclick = () => toggleHistoryDetail(r.id);
+                listDiv.appendChild(item);
+            });
+        }
+
+        function renderHistoryDetail(r) {
+            // 分类统计
+            const catStats = {};
+            (r.answers || []).forEach(a => {
+                if (!catStats[CHAPTER_NAMES[a.chapter] || ('第'+a.chapter+'章')]) catStats[CHAPTER_NAMES[a.chapter] || ('第'+a.chapter+'章')] = { total: 0, correct: 0 };
+                catStats[CHAPTER_NAMES[a.chapter] || ('第'+a.chapter+'章')].total++;
+                if (a.isCorrect) catStats[CHAPTER_NAMES[a.chapter] || ('第'+a.chapter+'章')].correct++;
+            });
+            const catRows = Object.entries(catStats)
+                .map(([cat, st]) => ({ cat, ...st, rate: Math.round((st.correct / st.total) * 100) }))
+                .sort((a, b) => a.rate - b.rate)
+                .map(item => `
+                    <div class="weakness-item">
+                        <div class="weakness-info">
+                            <div class="weakness-name">${item.cat}</div>
+                            <div class="weakness-detail">共 ${item.total} 题，对 ${item.correct} 题</div>
+                        </div>
+                        <div class="weakness-rate" style="color:${item.rate >= 80 ? 'var(--success)' : (item.rate >= 60 ? 'var(--brand-dark)' : 'var(--error)')}">${item.rate}%</div>
+                    </div>
+                `).join('');
+
+            // 错题回顾
+            const wrongs = (r.answers || []).filter(a => !a.isCorrect);
+            let wrongHtml;
+            if (wrongs.length === 0) {
+                wrongHtml = '<div class="empty-state"><div class="emoji">🎉</div><p>这一轮全对，没有错题！</p></div>';
+            } else {
+                wrongHtml = wrongs.map((a, i) => `
+                    <div class="mistake-item">
+                        <div class="mistake-q"><span style="color:var(--brand-dark);font-weight:900">${i + 1}.</span> ${a.questionText || ('#' + a.id)}</div>
+                        <div class="mistake-answer">
+                            你的答案：<span class="wrong-text">${a.selectedText}</span><br>
+                            正确答案：<span class="right-text">${a.correctText}</span>
+                        </div>
+                    </div>
+                `).join('');
+            }
+
+            const avg = r.durationSec ? Math.max(1, Math.round(r.durationSec / r.total)) : 0;
+            return `
+                <div class="hist-detail" onclick="event.stopPropagation()">
+                    <div class="hist-avgtime">⏱ 用时 ${fmtDuration(r.durationSec)} · 平均每题 ${avg} 秒 · 正确率 ${r.accuracy}%</div>
+                    <h4>🎯 知识点正确率</h4>
+                    ${catRows}
+                    <h4>📝 错题回顾（${wrongs.length}题）</h4>
+                    ${wrongHtml}
+                </div>
+            `;
+        }
+
+        function toggleHistoryDetail(id) {
+            historyExpandedId = (historyExpandedId === id) ? null : id;
+            renderHistory();
+        }
+
+        function confirmClearHistory() {
+            document.getElementById('confirm-title').textContent = '清空刷题记录';
+            document.getElementById('confirm-text').textContent = '确定要清空所有刷题记录吗？此操作不可撤销。';
+            document.getElementById('confirm-ok-btn').onclick = clearHistory;
+            document.getElementById('wb-confirm').classList.add('show');
+        }
+
+        function clearHistory() {
+            historyList = [];
+            saveHistoryList();
+            closeConfirm();
+            renderHistory();
+            showToast('刷题记录已清空');
+        }
+
+        // Keyboard support
+        document.addEventListener('keydown', (e) => {
+            if (!document.getElementById('screen-quiz').classList.contains('active')) return;
+
+            if (e.key >= '1' && e.key <= '4') {
+                const idx = parseInt(e.key) - 1;
+                if (!answered) selectOption(idx);
+            } else if (e.key === 'Enter' || e.key === ' ') {
+                if (!answered && selectedOption !== -1) {
+                    submitAnswer();
+                } else if (answered) {
+                    nextQuestion();
+                }
+            }
+        });
+    </script>
+<div class="kb-demo-badge">DEMO · 节选题库 24 题</div>
+<script>
+if (location.search.indexOf('demo=1') >= 0) {
+  document.documentElement.classList.add('kb-embed');
+  setTimeout(function () {
+    if (typeof startQuiz === 'function') {
+      try { startQuiz(); } catch (e) {}
+    }
+  }, 320);
+}
+</script>
+</body>
+</html>
